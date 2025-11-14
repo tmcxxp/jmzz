@@ -1,0 +1,15 @@
+jmzz/
+├── index.html
+├── prod.html
+├── styles.css
+├── script.js
+├── config/
+│   └── docs-config.json
+├── assets/
+│   ├── images/
+│   └── videos/
+└── docs/
+    ├── bearing/
+    ├── gear/
+    ├── hydraulic/
+    └── transmission/

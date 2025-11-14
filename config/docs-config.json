@@ -1,0 +1,47 @@
+{
+  "bearing": {
+    "title": "精密轴承技术文档",
+    "docs": [
+      {
+        "name": "精密轴承技术规格书.pdf",
+        "title": "精密轴承技术规格书",
+        "description": "PDF • 2.3 MB • 包含完整技术参数和性能指标"
+      },
+      {
+        "name": "精密轴承安装指南.pdf",
+        "title": "精密轴承安装指南",
+        "description": "PDF • 1.8 MB • 详细的安装步骤和注意事项"
+      }
+    ]
+  },
+  "gear": {
+    "title": "定制齿轮技术文档",
+    "docs": [
+      {
+        "name": "定制齿轮技术规格书.pdf",
+        "title": "定制齿轮技术规格书",
+        "description": "PDF • 2.1 MB • 齿轮参数和定制选项"
+      }
+    ]
+  },
+  "hydraulic": {
+    "title": "液压组件技术文档",
+    "docs": [
+      {
+        "name": "液压系统使用说明.xlsx",
+        "title": "液压系统使用说明",
+        "description": "EXCEL • 2.1 MB • 液压系统使用说明和注意事项"
+      },
+      {
+        "name": "液压系统安装手册.docx",
+        "title": "液压系统安装手册",
+        "description": "DOCX • 2.2 MB • 液压系统安装说明和注意事项"
+      },
+      {
+        "name": "液压组件技术规格书.pdf",
+        "title": "液压组件技术规格书",
+        "description": "PDF • 2.3 MB • 液压组件技术规格说明"
+      }
+    ]
+  }
+}

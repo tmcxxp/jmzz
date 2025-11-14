@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品中心 - 精密制造</title>
+	<!-- 自定义CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">精密制造</a>
+                <button class="mobile-menu-btn">☰</button>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="prod.html" class="active">产品中心</a></li>
+                    <li><a href="about.html">关于我们</a></li>
+                    <li><a href="contact.html">联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 产品页面标题区域 -->
+    <section class="product-hero">
+        <div class="container">
+            <h1 id="product-title">产品中心</h1>
+            <p id="product-subtitle">专业工业零部件制造解决方案</p>
+            <ul class="breadcrumb">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="prod.html">产品中心</a></li>
+                <li id="breadcrumb-product">产品详情</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 产品标签页 -->
+    <section class="product-tabs">
+        <div class="container">
+            <div class="tab-buttons">
+                <button class="tab-btn" data-tab="bearing">精密轴承</button>
+                <button class="tab-btn" data-tab="gear">定制齿轮</button>
+                <button class="tab-btn" data-tab="hydraulic">液压组件</button>
+                <button class="tab-btn" data-tab="transmission">传动部件</button>
+            </div>
+            
+            <!-- 精密轴承标签内容 -->
+            <div class="tab-content" id="bearing">
+                <div class="product-detail">
+                    <div class="product-gallery">
+                        <div class="main-image" id="main-image-bearing" style="background-image: url('./assets/images/jmzc1.jpg');"></div>
+                        <div class="thumbnail-container">
+                            <div class="thumbnail active" data-image="./assets/images/jmzc1.jpg" style="background-image: url('./assets/images/jmzc1.jpg')"></div>
+                            <div class="thumbnail" data-image="./assets/images/jmzc2.png" style="background-image: url('./assets/images/jmzc2.png')"></div>
+                            <div class="thumbnail" data-image="./assets/images/jmzc3.jpeg" style="background-image: url('./assets/images/jmzc3.jpeg')"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h2>精密轴承</h2>
+                        <p>我们的精密轴承采用优质材料和先进制造工艺，具有高精度、长寿命和优异性能，适用于各种严苛工况。</p>
+                        
+                        <h3>技术规格</h3>
+                        <table class="specs-table">
+                            <tr>
+                                <th>参数</th>
+                                <th>数值</th>
+                            </tr>
+                            <tr>
+                                <td>精度等级</td>
+                                <td>P0~P5</td>
+                            </tr>
+                            <tr>
+                                <td>内径范围</td>
+                                <td>10mm~500mm</td>
+                            </tr>
+                            <tr>
+                                <td>材质</td>
+                                <td>GCr15轴承钢/不锈钢/陶瓷</td>
+                            </tr>
+                            <tr>
+                                <td>工作温度</td>
+                                <td>-30℃~+150℃</td>
+                            </tr>
+                            <tr>
+                                <td>极限转速</td>
+                                <td>1000~20000rpm</td>
+                            </tr>
+                        </table>
+                        
+                        <div class="features">
+                            <div class="feature-card">
+                                <div class="feature-icon">⚙️</div>
+                                <h3>高精度</h3>
+                                <p>精度等级可达P5级，满足高精度设备需求</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🔧</div>
+                                <h3>长寿命</h3>
+                                <p>采用优质材料和热处理工艺，使用寿命长</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">📊</div>
+                                <h3>低噪音</h3>
+                                <p>优化设计，运行平稳，噪音低</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🌡️</div>
+                                <h3>耐高温</h3>
+                                <p>特殊材料和处理工艺，适应高温环境</p>
+                            </div>
+                        </div>
+                        
+                        <a href="index.html#contact" class="btn">立即咨询</a>
+						<button class="btn btn-outline download-trigger" data-product="bearing">
+							下载技术文档
+						</button>
+                    </div>
+                </div>
+                
+                <div class="applications">
+                    <div class="container">
+                        <h2 style="text-align: center; margin-bottom: 20px;">应用领域</h2>
+                        <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">我们的精密轴承广泛应用于以下领域</p>
+                        
+                        <div class="application-cards">
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>机床设备</h3>
+                                    <p>用于数控机床、加工中心等高精度设备主轴</p>
+                                </div>
+                            </div>
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>汽车工业</h3>
+                                    <p>应用于发动机、变速箱、轮毂等关键部位</p>
+                                </div>
+                            </div>
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>风电设备</h3>
+                                    <p>用于风力发电机主轴和偏航系统</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 定制齿轮标签内容 -->
+            <div class="tab-content" id="gear">
+                <div class="product-detail">
+                    <div class="product-gallery">
+                        <div class="main-image" id="main-image-gear" style="background-image: url('./assets/images/cl1.png');"></div>
+                        <div class="thumbnail-container">
+                            <div class="thumbnail active" data-image="./assets/images/cl1.png" style="background-image: url('./assets/images/cl1.png')"></div>
+                            <div class="thumbnail" data-image="./assets/images/cl2.jpg" style="background-image: url('./assets/images/cl2.jpg')"></div>
+                            <div class="thumbnail" data-image="./assets/images/cl3.jpeg" style="background-image: url('./assets/images/cl3.jpeg')"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h2>定制齿轮</h2>
+                        <p>我们根据客户需求定制各类齿轮，包括直齿轮、斜齿轮、锥齿轮等，确保最佳性能匹配和传动效率。</p>
+                        
+                        <h3>技术规格</h3>
+                        <table class="specs-table">
+                            <tr>
+                                <th>参数</th>
+                                <th>数值</th>
+                            </tr>
+                            <tr>
+                                <td>模数范围</td>
+                                <td>0.5~20</td>
+                            </tr>
+                            <tr>
+                                <td>精度等级</td>
+                                <td>5~8级</td>
+                            </tr>
+                            <tr>
+                                <td>材质</td>
+                                <td>45#钢/40Cr/20CrMnTi/不锈钢</td>
+                            </tr>
+                            <tr>
+                                <td>热处理</td>
+                                <td>调质/渗碳/氮化/高频淬火</td>
+                            </tr>
+                            <tr>
+                                <td>最大直径</td>
+                                <td>2000mm</td>
+                            </tr>
+                        </table>
+                        
+                        <div class="features">
+                            <div class="feature-card">
+                                <div class="feature-icon">📐</div>
+                                <h3>精密加工</h3>
+                                <p>采用数控机床和齿轮磨床，确保高精度</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🔄</div>
+                                <h3>定制设计</h3>
+                                <p>根据客户需求进行个性化设计和制造</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">⚡</div>
+                                <h3>高强度</h3>
+                                <p>优质材料和热处理工艺，承载能力强</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🔊</div>
+                                <h3>低噪音</h3>
+                                <p>优化齿形设计，运行平稳，噪音低</p>
+                            </div>
+                        </div>
+                        
+                        <a href="index.html#contact" class="btn">立即咨询</a>
+						<button class="btn btn-outline download-trigger" data-product="gear">
+							下载技术文档
+						</button>
+                    </div>
+                </div>
+                
+                <div class="applications">
+                    <div class="container">
+                        <h2 style="text-align: center; margin-bottom: 20px;">应用领域</h2>
+                        <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">我们的定制齿轮广泛应用于以下领域</p>
+                        
+                        <div class="application-cards">
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>工程机械</h3>
+                                    <p>用于挖掘机、装载机等设备的传动系统</p>
+                                </div>
+                            </div>
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>矿山设备</h3>
+                                    <p>应用于破碎机、球磨机等重型设备</p>
+                                </div>
+                            </div>
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>风电设备</h3>
+                                    <p>用于风力发电机的增速箱和偏航系统</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 液压组件标签内容 -->
+            <div class="tab-content" id="hydraulic">
+                <div class="product-detail">
+                    <div class="product-gallery">
+                        <div class="main-image" id="main-image-hydraulic" style="background-image: url('./assets/images/yyzj1.jpg');"></div>
+                        <div class="thumbnail-container">
+                            <div class="thumbnail active" data-image="./assets/images/yyzj1.jpg" style="background-image: url('./assets/images/yyzj1.jpg')"></div>
+                            <div class="thumbnail" data-image="./assets/images/yyzj2.jpg" style="background-image: url('./assets/images/yyzj2.jpg')"></div>
+                            <div class="thumbnail" data-image="./assets/images/yyzj3.jpg" style="background-image: url('./assets/images/yyzj3.jpg')"></div>
+
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h2>液压组件</h2>
+                        <p>我们的液压组件包括液压缸、液压阀、液压泵等，具有高性能、高可靠性和长寿命，适用于各种液压系统。</p>
+                        
+                        <h3>技术规格</h3>
+                        <table class="specs-table">
+                            <tr>
+                                <th>参数</th>
+                                <th>数值</th>
+                            </tr>
+                            <tr>
+                                <td>工作压力</td>
+                                <td>最高35MPa</td>
+                            </tr>
+                            <tr>
+                                <td>工作温度</td>
+                                <td>-20℃~+80℃</td>
+                            </tr>
+                            <tr>
+                                <td>材质</td>
+                                <td>45#钢/不锈钢/铝合金</td>
+                            </tr>
+                            <tr>
+                                <td>密封材料</td>
+                                <td>丁腈橡胶/氟橡胶/聚氨酯</td>
+                            </tr>
+                            <tr>
+                                <td>防护等级</td>
+                                <td>IP65~IP68</td>
+                            </tr>
+                        </table>
+                        
+                        <div class="features">
+                            <div class="feature-card">
+                                <div class="feature-icon">💪</div>
+                                <h3>高压力</h3>
+                                <p>最高工作压力可达35MPa，承载能力强</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🛡️</div>
+                                <h3>高可靠性</h3>
+                                <p>优质材料和精密加工，确保长期稳定运行</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🔍</div>
+                                <h3>精密控制</h3>
+                                <p>精确的流量和压力控制，响应灵敏</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🌊</div>
+                                <h3>耐腐蚀</h3>
+                                <p>特殊表面处理和材质选择，适应恶劣环境</p>
+                            </div>
+                        </div>
+                        
+                        <a href="index.html#contact" class="btn">立即咨询</a>
+						<button class="btn btn-outline download-trigger" data-product="hydraulic">
+							下载技术文档
+						</button>
+                    </div>
+                </div>
+                
+                <div class="applications">
+                    <div class="container">
+                        <h2 style="text-align: center; margin-bottom: 20px;">应用领域</h2>
+                        <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">我们的液压组件广泛应用于以下领域</p>
+                        
+                        <div class="application-cards">
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>工程机械</h3>
+                                    <p>用于挖掘机、起重机等设备的液压系统</p>
+                                </div>
+                            </div>
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>冶金设备</h3>
+                                    <p>应用于轧机、连铸机等重型冶金设备</p>
+                                </div>
+                            </div>
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>船舶设备</h3>
+                                    <p>用于船舶舵机、锚机等液压控制系统</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 传动部件标签内容 -->
+            <div class="tab-content" id="transmission">
+                <div class="product-detail">
+                    <div class="product-gallery">
+                        <div class="main-image" id="main-image-hydraulic" style="background-image: url('./assets/images/sample.png');"></div>
+                        <div class="thumbnail-container">
+                            <div class="thumbnail active" data-image="./assets/images/sample.png"></div>
+                            <div class="thumbnail" data-image="./assets/images/sample.png"></div>
+                            <div class="thumbnail" data-image="./assets/images/sample.png"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h2>传动部件</h2>
+                        <p>我们的传动部件介绍。</p>
+                        
+                        <h3>技术规格</h3>
+                        <table class="specs-table">
+                            <tr>
+                                <th>参数</th>
+                                <th>数值</th>
+                            </tr>
+                            <tr>
+                                <td>模数                        </td>
+                                <td>5                       </td>
+                            </tr>
+                            <tr>
+                                <td>压力角</td>
+                                <td>20°</td>
+                            </tr>
+                        </table>
+                        
+                        <div class="features">
+                            <div class="feature-card">
+                                <div class="feature-icon">💪</div>
+                                <h3>特色1</h3>
+                                <p>产品特色1描述</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🛡️</div>
+                                <h3>特色2</h3>
+                                <p>产品特色2描述</p>
+                            </div>
+                        </div>
+                        
+                        <a href="index.html#contact" class="btn">立即咨询</a>
+						<button class="btn btn-outline download-trigger" data-product="transmission">
+							下载技术文档
+						</button>
+                    </div>
+                </div>
+                
+                <div class="applications">
+                    <div class="container">
+                        <h2 style="text-align: center; margin-bottom: 20px;">应用领域</h2>
+                        <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">我们的传动部件广泛应用于以下领域</p>
+                        
+                        <div class="application-cards">
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>领域1</h3>
+                                    <p>领域1用途介绍</p>
+                                </div>
+                            </div>
+                            <div class="application-card">
+                                <div class="application-img" style="background-image: url('./assets/images/sample.png');"></div>
+                                <div class="application-info">
+                                    <h3>领域2</h3>
+                                    <p>领域2用途介绍</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>精密制造</h3>
+                    <p>专业工业零部件制造解决方案提供商，致力于为客户提供高质量的产品和服务。</p>
+                </div>
+                <div class="footer-column">
+                    <h3>快速链接</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="prod.html">产品中心</a></li>
+                        <li><a href="about.html">关于我们</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>产品类别</h3>
+                    <ul class="footer-links">
+                        <li><a href="prod.html?product=bearing">精密轴承</a></li>
+                        <li><a href="prod.html?product=gear">定制齿轮</a></li>
+                        <li><a href="prod.html?product=hydraulic">液压组件</a></li>
+                        <li><a href="prod.html?product=transmission">传动部件</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>联系我们</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+8612345678900">+86 123-4567-8900</a></li>
+                        <li><a href="mailto:info@precisionmanufacturing.com">info@precisionmanufacturing.com</a></li>
+                        <li>中国某省某市某区某工业园123号</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 精密制造有限公司 版权所有</p>
+            </div>
+        </div>
+    </footer>
+    <!-- 引入JavaScript文件 -->
+    <script src="script.js"></script>
+	
+	<!-- 文档下载弹窗 -->
+	<div id="downloadModal" class="modal">
+		<div class="modal-content">
+			<span class="close">&times;</span>
+			<h3 id="modalTitle">技术文档下载</h3>
+			
+			<!-- 添加下载全部按钮 -->
+			<div class="download-all-section">
+				<button class="btn btn-primary download-all-btn" id="downloadAllBtn">
+					📥 下载全部文档
+				</button>
+				<span class="download-all-info" id="downloadAllInfo"></span>
+			</div>			
+			
+			<div class="doc-list">
+				<div class="doc-item" data-file="精密轴承技术规格书.pdf">
+					<span class="doc-icon">📄</span>
+					<div class="doc-info">
+						<h4>精密轴承技术规格书</h4>
+						<p>PDF • 2.3 MB • 包含完整技术参数和性能指标</p>
+					</div>
+					<button class="btn btn-sm download-file">下载</button>
+				</div>
+				<div class="doc-item" data-file="精密轴承安装指南.pdf">
+					<span class="doc-icon">📄</span>
+					<div class="doc-info">
+						<h4>精密轴承安装指南</h4>
+						<p>PDF • 1.8 MB • 详细的安装步骤和注意事项</p>
+					</div>
+					<button class="btn btn-sm download-file">下载</button>
+				</div>
+				<div class="doc-item" data-file="精密轴承维护手册.pdf">
+					<span class="doc-icon">📄</span>
+					<div class="doc-info">
+						<h4>精密轴承维护手册</h4>
+						<p>PDF • 3.1 MB • 维护保养和故障排除指南</p>
+					</div>
+					<button class="btn btn-sm download-file">下载</button>
+				</div>
+			</div>
+		</div>
+	</div>	
+	
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>精密制造 - 专业工业零部件解决方案</title>
+    <!-- 自定义CSS -->
+    <link rel="stylesheet" href="style.css">
+	<!-- 预加载关键帧 -->
+	<link rel="preload" as="video" href="./assets/videos/hero-background.mp4">
+
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">精密制造</a>
+                <button class="mobile-menu-btn">☰</button>
+                <ul class="nav-links">
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#products">产品中心</a></li>
+                    <li><a href="#about">关于我们</a></li>
+                    <li><a href="#contact">联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+	<!-- 英雄区域 -->
+	<section class="hero">
+		<div class="video-background">
+			<video autoplay muted loop playsinline id="heroVideo">
+				<source src="./assets/videos/hero-background.mp4" type="video/mp4">
+				<img src="./assets/images/hero-background.jpg" alt="工业制造">
+			</video>
+			<div class="video-overlay"></div>
+			<div class="video-loading" id="videoLoading">
+				<div class="loading-spinner"></div>
+				<span>视频加载中...</span>
+			</div>
+		</div>
+		
+		<div class="container">
+			<div class="hero-content">
+				<h1>专业工业零部件制造解决方案</h1>
+				<p>精密轴承、定制齿轮、液压组件、传动部件 - 为您提供全方位的工业零部件支持</p>
+				<div class="hero-buttons">
+					<a href="#products" class="btn btn-primary">查看产品</a>
+					<a href="#contact" class="btn btn-secondary">联系我们</a>
+				</div>
+			</div>
+		</div>
+		
+		<div class="scroll-indicator">
+			<span>向下滚动</span>
+			<div class="arrow"></div>
+		</div>
+	</section>
+
+    <!-- 产品展示区域 -->
+    <section id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>我们的产品</h2>
+                <p>我们提供各种精密制造产品，满足不同行业的严格要求</p>
+            </div>
+			
+            <div class="products">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('./assets/images/jmzc1.jpg');"></div>
+                    <div class="product-info">
+                        <h3>精密轴承</h3>
+                        <p>高精度、长寿命的工业轴承，适用于各种严苛工况</p>
+                        <a href="prod.html?product=bearing" class="btn">了解更多</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('./assets/images/cl1.png');"></div>
+                    <div class="product-info">
+                        <h3>定制齿轮</h3>
+                        <p>根据客户需求定制的各类齿轮，确保最佳性能匹配</p>
+                        <a href="prod.html?product=gear" class="btn">了解更多</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('./assets/images/yyzj1.jpg');"></div>
+                    <div class="product-info">
+                        <h3>液压组件</h3>
+                        <p>高性能液压系统组件，提供稳定可靠的动力传输</p>
+                        <a href="prod.html?product=hydraulic" class="btn">了解更多</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+		<div style="text-align: center; margin: 20px 0;">
+			<a class="btn" href="prod.html" style="display: inline-block;">
+				查看更多
+				<i style="margin-right: 8px;" class="es-icon es-icon-chevronright"></i>
+			</a>
+		</div>
+    </section>
+
+    <!-- 关于我们区域 -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>关于我们</h2>
+                    <p>精密制造有限公司成立于2005年，是一家专注于高精度工业零部件研发与制造的企业。我们拥有先进的生产设备和专业的技术团队，致力于为客户提供最优质的产品和服务。</p>
+                    <p>我们的产品广泛应用于汽车制造、航空航天、能源设备和重型机械等行业，以卓越的品质和可靠性赢得了国内外客户的信赖。</p>
+                    <p>我们始终坚持"质量第一，客户至上"的原则，不断引进先进技术，提升产品质量和生产效率，为客户创造更大价值。</p>
+                </div>
+                <div class="about-img"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们区域 -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>联系我们</h2>
+                <p>有任何问题或需求，请随时与我们联系</p>
+            </div>
+            <div class="contact-content">
+
+				<div class="contact-info">
+					<h3>联系信息</h3>
+					<div class="contact-grid">
+						<!-- 联系信息 -->
+						<div class="contact-details">
+							<p><strong>地址：</strong>中国某省某市某区某工业园123号</p>
+							<p><strong>电话：</strong>+86 123-4567-8900</p>
+							<p><strong>邮箱：</strong>info@precisionmanufacturing.com</p>
+							<p><strong>工作时间：</strong>周一至周五 8:00-17:00</p>
+						</div>
+						
+						<!-- 微信公众号二维码 -->
+						<div class="qr-item">
+							<div class="qr-code">
+								<img src="./assets/images/wechat-qr.png" alt="微信公众号二维码" onerror="this.style.display='none'">
+								<div class="qr-placeholder">微信公众号</div>
+							</div>
+							<p>关注公众号</p>
+						</div>
+						
+						<!-- 微信联系二维码 -->
+						<div class="qr-item">
+							<div class="qr-code">
+								<img src="./assets/images/wechat-contact.png" alt="微信联系二维码" onerror="this.style.display='none'">
+								<div class="qr-placeholder">微信联系</div>
+							</div>
+							<p>添加微信</p>
+						</div>
+					</div>
+				</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>精密制造</h3>
+                    <p>专业工业零部件制造解决方案提供商，致力于为客户提供高质量的产品和服务。</p>
+                </div>
+                <div class="footer-column">
+                    <h3>快速链接</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#products">产品中心</a></li>
+                        <li><a href="#about">关于我们</a></li>
+                        <li><a href="#contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>产品类别</h3>
+                    <ul class="footer-links">
+                        <li><a href="prod.html?product=bearing">精密轴承</a></li>
+                        <li><a href="prod.html?product=gear">定制齿轮</a></li>
+                        <li><a href="prod.html?product=hydraulic">液压组件</a></li>
+                        <li><a href="prod.html?product=transmission">传动部件</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>联系我们</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+8612345678900">+86 123-4567-8900</a></li>
+                        <li><a href="mailto:info@precisionmanufacturing.com">info@precisionmanufacturing.com</a></li>
+                        <li>中国某省某市某区某工业园123号</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 精密制造有限公司 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+<!-- 在首页的 </body> 标签前添加 -->
+<script src="script.js"></script>
+</body>
+</html>
